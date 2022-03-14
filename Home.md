@@ -3,9 +3,10 @@ Welcome to the christinlee367.github.io wiki!
 GitHub pages action
 ***
 1. Come up with three of your own Beneficial and corresponding Harmful Effects of Computing
-    
+    3 Beneficial on Computing: Increase your productivity, Connects you to the Internet, Can store vast amounts of information and reduce waste
+    3 Harmful Effects of Computing: Relationships and Social Skills Issues, Health Problems, Browsing Online Can Be Dangerous. 
 2. Talk about dopamine issues above. Real? Parent conspiracy? Anything that is impacting your personal study and success in High School?
-
+    
 # 5.2 GitHub pages action -- Digital Empowerment
 ***
 1. How does someone empower themself in a digital world?
