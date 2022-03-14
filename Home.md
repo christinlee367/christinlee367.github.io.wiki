@@ -5,7 +5,7 @@ GitHub pages action
 1. Come up with three of your own Beneficial and corresponding Harmful Effects of Computing
     3 Beneficial on Computing: Increase your productivity, Connects you to the Internet, Can store vast amounts of information and reduce waste
     3 Harmful Effects of Computing: Relationships and Social Skills Issues, Health Problems, Browsing Online Can Be Dangerous. 
-![2](wikiDopanmine.png)
+![2](https://github.com/christinlee367/christinlee367.github.io/blob/main/wikiDopanmine.png)
 2. Talk about dopamine issues above. Real? Parent conspiracy? Anything that is impacting your personal study and success in High School?
     It is still astounding that we must still require a human response to answer our most important calls. it would be better to combine this trust with machine learning. Based on the flow chart, it is also a complicated process that is not fault-tolerant at all, but it is extremely realistic. Sometimes when making important calls such as job offers, can impact my personal study and success in High School negatively.
 
