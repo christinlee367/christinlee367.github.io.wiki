@@ -6,7 +6,7 @@ GitHub pages action
     
 2. Talk about dopamine issues above. Real? Parent conspiracy? Anything that is impacting your personal study and success in High School?
 
-# GitHub pages action -- Digital Empowerment
+# 5.2 GitHub pages action -- Digital Empowerment
 ***
 1. How does someone empower themself in a digital world?
 2. How does someone that is empowered help someone that is not empowered? Describe something you could do at Del Norte HS.
